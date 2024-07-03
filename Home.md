@@ -13,7 +13,7 @@ Vậy ai là người đứng sau toàn bộ? Mình bắt đầu từ gốc rễ
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/49c8c888-3a3e-4b5e-a323-7c1cc5e09156)
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/c87b7812-760a-4a8a-86b8-cfcf425e37a5)
 
-# Dù vậy, mọi chứng cứ thu thập được thể hiện rõ 1-1 người đứng sau project đầy mờ ám này là Hùng
+# Mọi chứng cứ thu thập được thể hiện rõ 1-1 người đứng sau project đầy mờ ám này là Hùng
 ## 1. Mail trả về mời mail trường vào nhóm thất bại tự động 
 (thiếu đuôi miền .vn đã fuck up ra mã sinh viên của Hùng)
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/c4f093a7-8df6-4428-9ab4-c7fae338691d)
