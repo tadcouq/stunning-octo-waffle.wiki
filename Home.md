@@ -8,7 +8,7 @@ Vậy nó có ý nghĩa gì trong trường hợp này? Việc đưa tới một
 Vậy ai là người đứng sau toàn bộ? Mình bắt đầu từ gốc rễ lửa tạo nên, email từ địa chỉ "dysingershondra130@outlook.com" gửi tới thẳng cho mình và hơn 300 sinh viên khác vào 3h chiều ngày 03/07/2024 với sản phẩm demo trên 1 video youtube của chủ kênh đã tự show ra bản thân là ai "Hùng Bùi".
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/b1002c04-3dd6-42cc-9fb3-f67b01f1f741)
 
-"Hùng Bùi" và mail nói trên đã là những manh mối đầu tiên kéo đến vấn đề, tra cứu về email thì đây là một email chia sẻ chung sử dụng để học trực tuyến từ cuối năm 2022 trên 1 diễn đàn. Truy cập đào sâu hơn, ban đầu không có bất kỳ dấu vết nào về "Hùng Bùi", đổi lại là 1 mớ mail rác và xác nhận 2FA, nhưng bất ngờ khi đào sang phần tin nhắn gửi, có vẻ idol Hùng có vẻ như đã có tìm hiểu được cách thuật toán hoạt động và có nhờ tới tham mưu tới 1 sinh viên khác trong trường dưới danh tính "ẩn danh" này.
+"Hùng Bùi" và mail nói trên đã là những manh mối đầu tiên kéo đến vấn đề, tra cứu về email thì đây là một email chia sẻ chung sử dụng để học trực tuyến từ cuối năm 2022 trên 1 diễn đàn. Lấy độc trị độc truy cập đào sâu hơn, ban đầu không có bất kỳ dấu vết nào về "Hùng Bùi", đổi lại là 1 mớ mail rác và xác nhận 2FA, nhưng bất ngờ khi đào sang phần tin nhắn gửi, có vẻ idol Hùng có vẻ như đã có tìm hiểu được cách thuật toán hoạt động và có nhờ tới tham mưu tới 1 sinh viên khác trong trường dưới danh tính "ẩn danh" này.
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/f9750d15-970d-4d8e-8533-c2293fe24d28)
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/49c8c888-3a3e-4b5e-a323-7c1cc5e09156)
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/c87b7812-760a-4a8a-86b8-cfcf425e37a5)
@@ -28,7 +28,5 @@ Xem trong Device List tài khoản này có đăng nhập, bất ngờ gồm 1 P
 Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home đúng chuẩn hoàn toàn là thiết bị trong video, chứng minh Hùng là người đứng sau tất cả.
 
 Massive OPSEC skill issue OMEGALUL
-ybc
-
 
 
