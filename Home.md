@@ -1,8 +1,6 @@
 # Mọi hành động đều có rủi ro
 
-Bảo mật hoạt động (OPSEC) là một quy trình quản lý rủi ro và bảo mật nhằm ngăn chặn thông tin nhạy cảm rơi vào tay kẻ xấu. Một ý nghĩa khác của OPSEC là một quy trình xác định các hành động dường như vô hại nhưng có thể vô tình tiết lộ dữ liệu quan trọng hoặc nhạy cảm cho tội phạm mạng.
-
-Vậy nó có ý nghĩa gì trong trường hợp này? Việc đưa tới một ứng dụng tra cứu điểm sinh viên có thể thiết thực nhưng doxx cả thông tin mặt, tên,... từ hệ thống việc xâm nhập hệ thống để truy xuất dữ liệu điểm số sinh viên mà không được sự cho phép của người quản lý hệ thống là hành vi vi phạm pháp luật và có thể bị xử lý hình sự theo quy định của Luật An ninh mạng năm 2018 và điều 289 của Bộ luật Hình sự năm 2015, sửa đổi, bổ sung năm 2017 quy định về tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác.
+Vậy nó có ý nghĩa gì trong trường hợp này? Việc đưa tới một ứng dụng tra cứu điểm sinh viên có thể thiết thực nhưng doxx cả thông tin mặt, tên, chi tiết bảng điểm của một cá nhân từ hệ thống là xâm phạm quyền riêng tư thông tin vô cùng nghiêm trọng. Việc xâm nhập hệ thống để truy xuất dữ liệu điểm số sinh viên mà không được sự cho phép của người quản lý hệ thống là hành vi vi phạm pháp luật và có thể bị xử lý hình sự theo quy định của Luật An ninh mạng năm 2018 và điều 289 của Bộ luật Hình sự năm 2015, sửa đổi, bổ sung năm 2017 quy định về tội xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác.
 
 # Chi tiết
 Vậy ai là người đứng sau toàn bộ? Mình bắt đầu từ gốc rễ lửa tạo nên, email từ địa chỉ "dysingershondra130@outlook.com" gửi tới thẳng cho mình và hơn 300 sinh viên khác vào 3h chiều ngày 03/07/2024 với sản phẩm demo trên 1 video youtube của chủ kênh đã tự show ra bản thân là ai "Hùng Bùi".
@@ -25,7 +23,7 @@ Nếu đã xem video demo app của Hùng, ta thấy rõ trong hệ thống fold
 
 Xem trong Device List tài khoản này có đăng nhập, bất ngờ gồm 1 PC và 1 Laptop. Loại bỏ chiếc PC, ta có thông tin thiết bị đã dùng trên demo (Bitlocker? lmao, u gud?)
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/e587750b-8aed-42f1-9706-d9677bfb0cd5)
-Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home đúng chuẩn hoàn toàn là thiết bị trong video, chứng minh Hùng là người đứng sau tất cả.
+Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home là thiết bị trong video, chứng minh Hùng là người đứng sau tất cả.
 
 Massive OPSEC skill issue OMEGALUL
 
