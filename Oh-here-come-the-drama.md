@@ -25,6 +25,8 @@ Xem trong Device List tài khoản này có đăng nhập, bất ngờ gồm 1 P
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/e587750b-8aed-42f1-9706-d9677bfb0cd5)
 Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home có vẻ là thiết bị trong video demo của Hùng
 
+Massive OPSEC skill issue OMEGALUL
+
 # Liệu phần mềm đã có thể bị phát tán chưa?
 
 Đáng tiếc, đã có sự trao đổi phát tán ứng dụng.
@@ -32,6 +34,5 @@ Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy t
 
 HOÀN TOÀN KHÔNG THỂ CHẤP NHẬN NỔI. Dù video demo vào 04/07/2024 đã bị gỡ bỏ khỏi youtube sau bài viết của anh Kiệt trên Facebook, nhưng những chứng cứ trên đã đủ để kết luận Hùng đã có phân tán phần mềm, có thể gây hậu quả vô cùng khôn lường.
 
-Massive OPSEC skill issue OMEGALUL
 
 
