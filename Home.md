@@ -23,7 +23,7 @@ Nếu đã xem video demo app của Hùng, ta thấy rõ trong hệ thống fold
 
 Xem trong Device List tài khoản này có đăng nhập, bất ngờ gồm 1 PC và 1 Laptop. Loại bỏ chiếc PC, ta có thông tin thiết bị đã dùng trên demo (Bitlocker? lmao, u gud?)
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/e587750b-8aed-42f1-9706-d9677bfb0cd5)
-Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home là thiết bị trong video, chứng minh Hùng là người đứng sau tất cả.
+Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home có vẻ là thiết bị trong video demo của Hùng
 
 Massive OPSEC skill issue OMEGALUL
 
