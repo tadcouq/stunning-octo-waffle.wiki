@@ -11,7 +11,7 @@ Vậy ai là người đứng sau toàn bộ? Mình bắt đầu từ gốc rễ
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/49c8c888-3a3e-4b5e-a323-7c1cc5e09156)
 ![Untitled](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/c87b7812-760a-4a8a-86b8-cfcf425e37a5)
 
-# Mọi chứng cứ thu thập được thể hiện rõ 1-1 người đứng sau project đầy mờ ám này là Hùng
+# Chứng cứ thu thập được thể hiện rõ 1-1 người đứng sau project đầy mờ ám này là Hùng
 ## 1. Mail trả về mời mail trường vào nhóm thất bại tự động 
 (thiếu đuôi miền .vn đã fuck up ra mã sinh viên của Hùng)
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/c4f093a7-8df6-4428-9ab4-c7fae338691d)
@@ -24,6 +24,13 @@ Nếu đã xem video demo app của Hùng, ta thấy rõ trong hệ thống fold
 Xem trong Device List tài khoản này có đăng nhập, bất ngờ gồm 1 PC và 1 Laptop. Loại bỏ chiếc PC, ta có thông tin thiết bị đã dùng trên demo (Bitlocker? lmao, u gud?)
 ![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/e587750b-8aed-42f1-9706-d9677bfb0cd5)
 Mã máy 82V2 của Acer, sau 1 hồi google, Acer ASPIRE E5-576G đang chạy trên Win 11 Home có vẻ là thiết bị trong video demo của Hùng
+
+# Liệu phần mềm đã có thể bị phát tán chưa?
+
+Đáng tiếc, đã có sự trao đổi phát tán ứng dụng.
+![image](https://github.com/tadcouq/stunning-octo-waffle/assets/88364090/8579524a-ece4-4a6d-bcc0-cf51838024c6)
+
+HOÀN TOÀN KHÔNG THỂ CHẤP NHẬN NỔI. Dù video demo vào 04/07/2024 đã bị gỡ bỏ khỏi youtube sau bài viết của anh Kiệt trên Facebook, nhưng những chứng cứ trên đã đủ để kết luận Hùng đã có phân tán phần mềm, có thể gây hậu quả vô cùng khôn lường.
 
 Massive OPSEC skill issue OMEGALUL
 
